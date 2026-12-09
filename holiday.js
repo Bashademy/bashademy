@@ -41,9 +41,9 @@
       '<h2 id="holiday-title">You run the business.<br><em>We’ll grow it online.</em></h2>' +
       '<p id="holiday-desc">The holidays are your busiest time. Let Bashademy take care of your digital growth while you focus on your customers and day-to-day operations. Small businesses get special festive offers this season.</p>' +
       '<ul class="holiday-list">' +
-        '<li>SEO &amp; search visibility</li>' +
-        '<li>Social media content &amp; campaigns</li>' +
-        '<li>Website improvements &amp; digital marketing</li>' +
+        '<li>A new or improved website</li>' +
+        '<li>SEO &amp; visibility in AI assistants</li>' +
+        '<li>AI automation for enquiries &amp; admin</li>' +
       '</ul>' +
       '<div class="holiday-actions">' +
         '<a class="holiday-cta" href="' + WA + '" target="_blank" rel="noopener">Claim your holiday offer <span aria-hidden="true">↗</span></a>' +

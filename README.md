@@ -1,15 +1,16 @@
 # Bashademy — Digital Growth Website
 
-A multi-page static website for Bashademy, positioned as a digital growth company focused on SEO and digital marketing, with social media marketing, web development and custom digital solutions.
+A multi-page static website for Bashademy, focused on three services: websites, SEO & AI visibility, and AI automation & consultation.
 
 ## Pages included
 
 - `index.html` — Digital growth homepage
 - `services.html` — Services overview
-- `seo-services.html` — SEO / search engine optimisation service page
-- `digital-marketing.html` — Digital marketing service page
-- `social-media-marketing.html` — Social media marketing service page
-- `web-development.html` — Web and software development page
+- `web-development.html` — Websites & web apps
+- `seo-services.html` — SEO & AI visibility
+- `ai-automation.html` — AI automation & consultation
+- `digital-marketing.html`, `social-media-marketing.html` — retired; redirect to `services.html`
+- `holiday.css`, `holiday.js` — seasonal popup, snow and Santa hat (1 Dec to 6 Jan only)
 - `our-work.html` — Portfolio / case-study showcase with embed and reporting placeholders
 - `about.html` — About Bashademy
 - `contact.html` — WhatsApp-first contact page
