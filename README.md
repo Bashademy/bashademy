@@ -10,6 +10,7 @@ A multi-page static website for Bashademy, focused on three services: websites, 
 - `seo-services.html` — SEO & AI visibility
 - `ai-automation.html` — AI automation & consultation
 - `digital-marketing.html`, `social-media-marketing.html` — retired; redirect to `services.html`
+- `chatbot.css`, `chatbot.js` — Bashademy Assistant chat widget (free, no external service; edit answers in the INTENTS list)
 - `holiday.css`, `holiday.js` — seasonal popup, snow and Santa hat (1 Dec to 6 Jan only)
 - `our-work.html` — Portfolio / case-study showcase with embed and reporting placeholders
 - `about.html` — About Bashademy
