@@ -1,0 +1,31 @@
+@font-face{font-family:Manrope;src:url(manrope.woff2) format('woff2');font-weight:200 800;font-display:swap}
+/* Sizes use the stage's own width and height, so the same design fits a projector, an LED wall or a small preview. */
+.stage{--u:min(1cqw,1.78cqh);container-type:size;position:relative;overflow:hidden;color:var(--ink);background:var(--bg);font-family:Manrope,'Noto Sans Sinhala','Noto Sans Tamil','Nirmala UI',system-ui,sans-serif;line-height:1.1}
+.stage::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 48%,color-mix(in srgb,var(--bg),#fff 20%),var(--bg) 58%,color-mix(in srgb,var(--bg),#000 32%))}
+.stage *{box-sizing:border-box;margin:0}
+.stage [hidden]{display:none!important}
+.stage>header,.stage>main,.stage>footer{position:absolute;left:calc(var(--u)*4);right:calc(var(--u)*4)}
+.stage .leaves{position:absolute;inset:0;width:100%;height:100%;fill:var(--accent)}
+.stage .far{opacity:.13}.stage .near{opacity:.24}
+.stage>header{top:calc(var(--u)*3);display:flex;justify-content:center;align-items:center;gap:calc(var(--u)*1.8);text-align:left}
+.stage>header img{height:calc(var(--u)*6.5);max-width:calc(var(--u)*20);object-fit:contain}
+.stage h1{font-size:calc(var(--u)*3.4);font-weight:700;letter-spacing:-.03em;text-wrap:balance}
+.stage .sub{font-size:calc(var(--u)*1.7);font-weight:600;margin-top:calc(var(--u)*.4)}
+.stage>main{top:calc(var(--u)*11);bottom:calc(var(--u)*6.5);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(var(--u)*2);text-align:center}
+.stage .prize{font-size:calc(var(--u)*3.8);font-weight:700;letter-spacing:-.025em;text-wrap:balance}
+.stage .reels{--h:min(calc(var(--u)*23),calc(100cqw/var(--n)*1.05));display:flex;gap:calc(var(--u)*1.2)}
+.stage .reel{width:calc(var(--h)*.74);height:var(--h);overflow:hidden;border-radius:calc(var(--h)*.11);background:#fff;color:#08130e;box-shadow:0 calc(var(--u)*1) calc(var(--u)*2.6) #0005;position:relative;transition:background .35s,color .35s}
+.stage .reel::after{content:'';position:absolute;inset:0;background:linear-gradient(#0004,#0000 24%,#0000 76%,#0004);transition:opacity .35s}
+.stage .strip{will-change:transform}
+.stage .strip b{display:grid;place-items:center;height:var(--h);font-size:calc(var(--h)*.86);font-weight:800;letter-spacing:-.04em;font-variant-numeric:tabular-nums;line-height:1}
+.stage .reel.stopped::after,.stage[data-phase=result] .reel::after{opacity:0}
+.stage[data-phase=result] .reel{background:var(--accent);color:var(--on-accent)}
+.stage[data-phase=ready] .strip{transition:transform .5s ease-out}
+.stage .who{font-size:calc(var(--u)*5);font-weight:800;letter-spacing:-.035em;min-height:1.15em;text-wrap:balance}
+.stage>footer{bottom:calc(var(--u)*2.2);display:flex;justify-content:space-between;align-items:flex-end;gap:calc(var(--u)*3);font-size:calc(var(--u)*1.4);font-weight:600}
+.stage .past{list-style:none;padding:0;display:flex;gap:calc(var(--u)*2.6);min-width:0;overflow:hidden;white-space:nowrap}
+.stage .past li{overflow:hidden;text-overflow:ellipsis}
+.stage .past b{font-weight:800}
+.stage .by{flex:none;font-size:calc(var(--u)*1.15)}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.stage h1.long{font-size:calc(var(--u)*2.4)}.stage .prize.long{font-size:calc(var(--u)*2.7)}.stage .who.long{font-size:calc(var(--u)*3.2)}

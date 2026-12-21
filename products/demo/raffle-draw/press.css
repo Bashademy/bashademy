@@ -1,0 +1,16 @@
+@font-face{font-family:Manrope;src:url(manrope.woff2) format('woff2');font-weight:200 800;font-display:swap}
+.press{container-type:size;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:12px;padding:28px 20px;text-align:center;color:var(--ink);background:radial-gradient(circle at 50% 50%,color-mix(in srgb,var(--bg),#fff 16%),var(--bg) 70%);font-family:Manrope,'Noto Sans Sinhala','Noto Sans Tamil','Nirmala UI',system-ui,sans-serif;touch-action:manipulation;user-select:none;-webkit-user-select:none;overflow:hidden}
+.press *{box-sizing:border-box;margin:0}
+.press [hidden]{display:none!important}
+.press header{display:grid;justify-items:center;gap:1.5cqh}
+.press header img{max-height:9cqh;max-width:50cqw;object-fit:contain}
+.press .event{font-size:clamp(15px,3.4cqmin,30px);font-weight:600}
+.press .for{font-size:clamp(20px,6.4cqmin,56px);font-weight:700;letter-spacing:-.03em;line-height:1.1;text-wrap:balance}
+.press .big{flex:none;width:min(68cqw,44cqh);aspect-ratio:1;border:0;border-radius:50%;font:800 min(15cqw,10.5cqh)/1 Manrope,system-ui,sans-serif;letter-spacing:-.045em;color:var(--on-accent);background:var(--accent);box-shadow:0 min(4.5cqw,3cqh) 0 color-mix(in srgb,var(--accent),#000 38%),0 min(7cqw,5cqh) min(9cqw,6cqh) #0006;cursor:pointer;transition:transform .09s,box-shadow .09s;-webkit-tap-highlight-color:transparent}
+.press .big:active:not(:disabled),.press[data-phase=spinning] .big{transform:translateY(min(3.6cqw,2.4cqh));box-shadow:0 min(.9cqw,.6cqh) 0 color-mix(in srgb,var(--accent),#000 38%),0 2cqh 3cqh #0005}
+.press .big:disabled{cursor:default}
+.press[data-phase=over] .big{font-size:min(9cqw,6cqh)}
+.press .big:focus-visible,.press .again:focus-visible{outline:4px solid var(--ink);outline-offset:6px}
+.press .after{min-height:min(140px,24cqh);display:grid;align-content:start;justify-items:center;gap:2cqh}
+.press .note{font-size:clamp(17px,4.4cqmin,38px);font-weight:700;line-height:1.2}
+.press .again{min-height:48px;padding:10px 22px;border-radius:99px;border:2px solid currentColor;background:none;color:inherit;font:600 16px/1.2 Manrope,system-ui,sans-serif;cursor:pointer}

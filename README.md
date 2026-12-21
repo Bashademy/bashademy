@@ -12,6 +12,7 @@ A multi-page static website for Bashademy, focused on three services: websites, 
 - `digital-marketing.html`, `social-media-marketing.html` — retired; redirect to `services.html`
 - `chatbot.css`, `chatbot.js` — Bashademy Assistant chat widget (free, no external service; edit answers in the INTENTS list)
 - `holiday.css`, `holiday.js` — seasonal popup, snow and Santa hat (1 Dec to 6 Jan only)
+- `products/` — Products page, one page per product, `products.css`, images and the public demos (`products/demo/`)
 - `our-work.html` — Portfolio / case-study showcase with embed and reporting placeholders
 - `about.html` — About Bashademy
 - `contact.html` — WhatsApp-first contact page

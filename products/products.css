@@ -1,0 +1,30 @@
+/* Product pages. Builds on styles.css; only used under /products/. */
+.breadcrumbs+.page-hero{padding-top:45px}
+.product-shot{margin:0;width:100%}
+.product-shot img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 20px 50px rgba(6,69,43,.16)}
+.product-shot figcaption{margin-top:14px;font-size:12px;color:var(--muted)}
+.product-list{display:grid;gap:22px;padding-top:30px;padding-bottom:100px}
+.product-row{display:grid;grid-template-columns:1.05fr .95fr;background:#fff;border:1px solid var(--line);transition:border-color .2s}
+.product-row:hover{border-color:#8edbb0}
+.product-row-media{display:flex;align-items:center;padding:28px;background:#eaf8ef}
+.product-row-media img{display:block;width:100%;height:auto;border-radius:10px}
+.product-row-copy{padding:38px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.product-row-copy h2{font:700 30px/1.2 var(--display);letter-spacing:-1.2px;margin:0 0 14px}
+.product-row-copy p:not(.eyebrow){font-size:14px;line-height:1.8;color:var(--muted);margin:0 0 24px}
+.product-row-copy .eyebrow{margin-bottom:18px}
+.product-steps{padding-bottom:85px}
+.product-steps .steps p{font-size:13px}
+.product-more{display:grid;grid-template-columns:1.2fr .8fr;gap:70px;align-items:center;padding-top:85px;padding-bottom:85px}
+.product-more h2{font:700 clamp(32px,3.6vw,44px)/1.14 var(--display);letter-spacing:-2px;margin:0 0 20px}
+.product-more h2 span{color:#8ba69a}
+.product-more p:not(.eyebrow){font-size:14px;line-height:1.9;color:#5d7065;margin:0}
+.product-more .product-shot.is-phone{max-width:270px;margin-inline:auto}
+.product-more .product-shot.is-phone img{border-radius:30px}
+.feature-grid.is-six{grid-template-columns:repeat(3,1fr);row-gap:34px}
+.feature-grid.is-six p{font-size:13px}
+.product-faq{padding-top:85px}
+@media(max-width:900px){.product-row{grid-template-columns:1fr}.product-more{gap:40px}.feature-grid.is-six{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:680px){.product-row-media{padding:16px}.product-row-copy{padding:26px 22px}.product-row-copy h2{font-size:26px}.product-more{grid-template-columns:1fr;gap:30px;padding-top:65px;padding-bottom:65px}.product-steps{padding-bottom:65px}.product-faq{padding-top:65px}}
+@media(max-width:460px){.feature-grid.is-six{grid-template-columns:1fr}}
+.product-intro .hero-intro{margin-top:0}
+@media(max-width:680px){.product-intro .hero-intro{margin-top:26px}}
