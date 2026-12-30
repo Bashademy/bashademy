@@ -1,0 +1,67 @@
+/* Bashademy Learn. Builds on styles.css; only used under /learn/. */
+
+/* Hero side card */
+.learn-hero-card{position:relative;background:linear-gradient(165deg,#0a4a35,#032d22);border-radius:22px;padding:26px;color:#fff;box-shadow:0 24px 60px rgba(3,45,34,.25);overflow:hidden}
+.learn-hero-card::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(13,196,119,.35),transparent 70%)}
+.learn-hero-top{display:flex;align-items:center;gap:8px;font-size:9px;font-weight:800;letter-spacing:1.4px;color:#8de8b7}
+.learn-hero-top i{width:7px;height:7px;border-radius:50%;background:#ff4e45;box-shadow:0 0 0 4px rgba(255,78,69,.2)}
+.learn-hero-screen{position:relative;margin:20px 0 18px;aspect-ratio:16/9;border-radius:14px;background:linear-gradient(135deg,#0d5a40,#06402e);border:1px solid rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center}
+.learn-hero-screen span{width:64px;height:46px;border-radius:13px;background:#ff0033;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 25px rgba(255,0,51,.35)}
+.learn-hero-screen span::after{content:"";border-left:16px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+.learn-hero-screen small{position:absolute;left:14px;bottom:12px;font-size:10px;color:#b8d3c3;letter-spacing:.4px}
+.learn-hero-card strong{display:block;font:700 19px var(--display)}
+.learn-hero-card p{margin:6px 0 0;font-size:12px;color:#9eb8a9}
+
+/* Library */
+.learn-library{padding-top:30px;padding-bottom:100px}
+.learn-filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px}
+.learn-filter{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:9px 16px;font:600 12px var(--font);cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.learn-filter:hover{border-color:#8edbb0}
+.learn-filter[aria-pressed="true"]{background:var(--forest);border-color:var(--forest);color:#fff}
+.learn-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.learn-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;color:inherit;transition:border-color .2s,transform .2s,box-shadow .2s}
+.learn-card:hover,.learn-card:focus-visible{border-color:#8edbb0;transform:translateY(-3px);box-shadow:0 16px 36px rgba(6,69,43,.1)}
+.learn-thumb{position:relative;aspect-ratio:16/9;background:#dce7df}
+.learn-thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.learn-thumb::after{content:"";position:absolute;left:50%;top:50%;width:58px;height:40px;margin:-20px 0 0 -29px;border-radius:11px;background:rgba(255,0,51,.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5v14l11-7z' fill='%23fff'/%3E%3C/svg%3E") center/22px no-repeat;opacity:.92;transition:transform .2s}
+.learn-card:hover .learn-thumb::after{transform:scale(1.08)}
+.learn-time{position:absolute;right:8px;bottom:8px;z-index:1;padding:3px 7px;border-radius:5px;background:rgba(0,0,0,.78);color:#fff;font-size:11px;font-weight:700}
+.learn-body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.learn-cat{font-size:9px;font-weight:800;letter-spacing:1.3px;color:#0a9c61;text-transform:uppercase}
+.learn-body h3{font:700 17px/1.35 var(--display);letter-spacing:-.4px;margin:0}
+.learn-body p{font-size:13px;line-height:1.65;color:var(--muted);margin:0}
+.learn-body small{margin-top:auto;padding-top:6px;font-size:11px;color:#8ba69a}
+
+/* Empty state */
+.learn-empty{display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center;padding:38px;background:#fff;border:1px dashed #b9dcc8;border-radius:16px}
+.learn-empty-icon{width:72px;height:72px;border-radius:18px;background:#eaf8ef;display:flex;align-items:center;justify-content:center}
+.learn-empty-icon svg{width:34px;height:34px;fill:#087e55}
+.learn-empty h3{font:700 22px var(--display);letter-spacing:-.6px;margin:0 0 8px}
+.learn-empty p{font-size:14px;line-height:1.7;color:var(--muted);margin:0}
+.learn-empty-actions{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+
+/* Subscribe button */
+.button-youtube{background:#ff0033;color:#fff;border-color:#ff0033}
+.button-youtube:hover{background:#e0002d}
+
+/* Roadmap */
+.learn-roadmap .feature-grid{grid-template-columns:repeat(3,1fr)}
+.learn-badge{display:inline-block;margin-left:8px;padding:3px 8px;border-radius:999px;font:800 9px var(--font);letter-spacing:1px;vertical-align:middle}
+.learn-badge.is-live{background:#0dc477;color:#032d22}
+.learn-badge.is-soon{background:rgba(255,255,255,.12);color:#b8d3c3}
+.learn-roadmap a{color:#8de8b7;font-weight:700}
+
+/* Player */
+.learn-player{position:fixed;inset:0;z-index:1100;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(3,20,15,.86);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+.learn-player.is-open{opacity:1;visibility:visible}
+.learn-player-box{width:min(1000px,100%)}
+.learn-player-frame{position:relative;aspect-ratio:16/9;background:#000;border-radius:14px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.learn-player-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.learn-player-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:14px;color:#fff}
+.learn-player-bar strong{font:700 16px var(--display)}
+.learn-player-bar a{color:#8de8b7;font-size:12px;font-weight:700;white-space:nowrap}
+.learn-player-close{position:absolute;top:16px;right:16px;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;font-size:22px;cursor:pointer}
+.learn-player-close:hover,.learn-player-close:focus-visible{background:rgba(255,255,255,.2)}
+
+@media(max-width:900px){.learn-grid{grid-template-columns:repeat(2,1fr)}.learn-empty{grid-template-columns:auto 1fr}.learn-empty-actions{grid-column:1/-1;flex-direction:row;flex-wrap:wrap}.learn-roadmap .feature-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.learn-grid{grid-template-columns:1fr}.learn-empty{grid-template-columns:1fr;padding:28px 22px}.learn-player-bar{flex-direction:column;align-items:flex-start;gap:6px}}

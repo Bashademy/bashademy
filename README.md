@@ -64,3 +64,9 @@ For growth charts, replace the illustrative bars with a chart or screenshot base
 ## Before launch
 
 Review all wording and confirm that every service listed is actually offered. The portfolio is intentionally a template: no client names, social posts or growth results have been invented.
+
+## Bashademy Learn (`/learn/`)
+
+Video tutorials from the Bashademy YouTube channel. To add a video, open `learn/videos.js`,
+copy an example line, fill in the YouTube link, title and category, and push. The page builds
+the cards, topic filters, player and video structured data automatically.

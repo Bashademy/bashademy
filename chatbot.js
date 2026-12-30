@@ -112,6 +112,12 @@
       answer: function () { return '<p>Of course! You can reach the Bashademy team directly on WhatsApp at <strong>+94 70 142 1951</strong>.</p>' +
         waButton('Chat with the team', 'Hello Bashademy, '); } },
 
+    { id: 'learn', keys: ['learn', 'learning', 'tutorial', 'tutorials', 'course', 'courses', 'lesson', 'lessons', 'youtube', 'video', 'videos', 'teach', 'education', 'study', 'class', 'classes', 'training'],
+      answer: function () { return '<p>📚 <strong>Bashademy Learn</strong> has free video tutorials from our YouTube channel, with courses and interactive learning tools on the way.</p>' +
+        '<p><a href="' + page('learn/index.html') + '">Go to Bashademy Learn →</a></p>' +
+        '<p><a href="https://www.youtube.com/@Bashademy?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube ↗</a></p>'; },
+      chips: ['Our services', 'Talk to a person'] },
+
     { id: 'thanks', keys: ['thanks', 'thank you', 'thx', 'cheers', 'great', 'awesome', 'perfect', 'nice', 'ok', 'okay', 'cool'],
       answer: function () { return '<p>You\'re welcome! Is there anything else I can help with?</p>'; },
       chips: ['Our services', 'Book a free consultation'] },
@@ -125,9 +131,9 @@
     'Our services': 'services', 'Websites': 'website', 'SEO & AI visibility': 'seo', 'AI automation': 'automation',
     'AI consultation': 'consult', 'Chatbots': 'chatbot', 'Pricing': 'price', 'How much does a website cost?': 'price',
     'How long does it take?': 'time', 'What is AI visibility?': 'aivis', 'Get a free SEO review': 'seoreview',
-    'Book a free consultation': 'book', 'Talk to a person': 'human', 'Holiday offer': 'holiday'
+    'Book a free consultation': 'book', 'Talk to a person': 'human', 'Holiday offer': 'holiday', 'Free tutorials': 'learn'
   };
-  var START_CHIPS = ['Our services', 'Websites', 'SEO & AI visibility', 'AI automation', 'Pricing', 'Talk to a person'];
+  var START_CHIPS = ['Our services', 'Websites', 'SEO & AI visibility', 'AI automation', 'Free tutorials', 'Pricing', 'Talk to a person'];
 
   function norm(t) { return ' ' + t.toLowerCase().replace(/[^a-z0-9\s'.-]/g, ' ').replace(/\s+/g, ' ').trim() + ' '; }
   function match(text) {
