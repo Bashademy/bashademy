@@ -21,16 +21,20 @@
   /* ---------------- Knowledge base ---------------- */
   var INTENTS = [
     { id: 'greet', keys: ['hi', 'hello', 'hey', 'hiya', 'good morning', 'good afternoon', 'good evening', 'ayubowan', 'vanakkam', 'howdy'],
-      answer: function () { return '<p>Hi there! 👋 How can I help today? You can ask about websites, SEO, AI automation or booking a free consultation.</p>'; },
+      answer: function () { return '<p>Hi there! 👋 How can I help today? You can ask about websites, SEO, social media, design or booking a free consultation.</p>'; },
       chips: ['Our services', 'Pricing', 'Book a free consultation'] },
 
     { id: 'services', keys: ['service', 'services', 'what do you do', 'what you do', 'offer', 'help with', 'what can you', 'provide', 'bashademy do'],
-      answer: function () { return '<p>Bashademy helps small and growing businesses with three things:</p><ul>' +
-        '<li><a href="' + page('web-development.html') + '">Websites &amp; web apps</a>: fast, mobile-friendly sites that turn visitors into enquiries</li>' +
-        '<li><a href="' + page('seo-services.html') + '">SEO &amp; AI visibility</a>: get found on Google, Google Maps and AI assistants like ChatGPT</li>' +
-        '<li><a href="' + page('ai-automation.html') + '">AI automation &amp; consultation</a>: automate enquiries, follow-ups, bookings and admin</li></ul>' +
+      answer: function () { return '<p>Bashademy is a creative digital company. We offer:</p><ul>' +
+        '<li><a href="' + page('web-development.html') + '">Websites &amp; web apps</a>: fast, mobile-friendly sites</li>' +
+        '<li><a href="' + page('seo-services.html') + '">SEO &amp; AI visibility</a>: get found on Google, Maps and AI assistants</li>' +
+        '<li><a href="' + page('social-media-marketing.html') + '">Social media marketing</a>: content planned, created and managed</li>' +
+        '<li><a href="' + page('services.html#brand') + '">Brand identity &amp; design</a>: logos, posters and product design</li>' +
+        '<li><a href="' + page('services.html#photo-video') + '">Photo &amp; video</a>: photography, videos and reels</li>' +
+        '<li><a href="' + page('services.html#strategy') + '">Digital strategy</a>: clear advice and next steps</li>' +
+        '</ul>' +
         '<p>Which one would you like to know more about?</p>'; },
-      chips: ['Websites', 'SEO & AI visibility', 'AI automation'] },
+      chips: ['Websites', 'SEO & AI visibility', 'Social media', 'Brand & design', 'Photo & video'] },
 
     { id: 'website', keys: ['website', 'web site', 'web design', 'web development', 'landing page', 'redesign', 'new site', 'web app', 'webapp', 'ecommerce', 'e-commerce', 'online store', 'shop'],
       answer: function () { return '<p>We design and build fast, mobile-friendly websites and web apps that explain what you do clearly and make it easy for customers to contact you.</p>' +
@@ -54,24 +58,18 @@
       answer: function () { return '<p>Happy to take a look! Send us your website address on WhatsApp and we\'ll get back to you with a few quick wins.</p>' +
         waButton('Request a free SEO review', "Hello Bashademy, I'd like a free SEO review of my website: "); } },
 
-    { id: 'automation', keys: ['automation', 'automate', 'automated', 'workflow', 'zapier', 'make.com', 'n8n', 'crm', 'follow up', 'follow-up', 'lead', 'leads', 'booking', 'appointment', 'reminder', 'admin', 'repetitive', 'save time', 'busywork', 'ai for my business', 'use ai'],
-      answer: function () { return '<p>AI automation takes repetitive work off your plate. Popular automations include:</p><ul>' +
-        '<li>Capturing every enquiry from your website, WhatsApp and social media in one place</li>' +
-        '<li>Instant replies and automatic follow-ups for new leads</li>' +
-        '<li>Online booking with calendar sync and reminders</li>' +
-        '<li>Connecting forms, spreadsheets, email, invoices and your CRM</li></ul>' +
-        '<p>We connect the tools you already use and keep a person in charge of the important decisions.</p>' +
-        '<p><a href="' + page('ai-automation.html') + '">See AI automation →</a></p>'; },
-      chips: ['AI consultation', 'Chatbots', 'Book a free consultation'] },
+    { id: 'automation', keys: ['automation', 'automate', 'automated', 'workflow', 'zapier', 'make.com', 'n8n', 'crm', 'ai agent', 'ai consultation'],
+      answer: function () { return '<p>We don\'t offer AI automation as a service any more. We now focus on creative work: websites, SEO, social media marketing, design, photo and video.</p>'; },
+      chips: ['Our services', 'Talk to a person'] },
 
-    { id: 'chatbot', keys: ['chatbot', 'chat bot', 'bot', 'assistant', 'whatsapp bot', 'ai agent', 'virtual assistant', 'are you human', 'are you a robot', 'are you ai', 'who are you'],
-      answer: function () { return '<p>I\'m the Bashademy Assistant, a simple automated helper. 🙂</p>' +
-        '<p>We build chat assistants like me for businesses too, on your website or WhatsApp. They can answer common questions, share prices and opening hours, take bookings and hand over to a person when needed.</p>'; },
-      chips: ['AI automation', 'Talk to a person'] },
+    { id: 'chatbot', keys: ['chatbot', 'chat bot', 'bot', 'assistant', 'virtual assistant', 'are you human', 'are you a robot', 'are you ai', 'who are you'],
+      answer: function () { return '<p>I\'m the Bashademy Assistant, a simple automated helper. 🙂 I can answer common questions, and the team can help with anything else on WhatsApp.</p>'; },
+      chips: ['Our services', 'Talk to a person'] },
 
-    { id: 'consult', keys: ['consultation', 'consult', 'consulting', 'advice', 'advise', 'strategy', 'where to start', 'not sure', 'ai training', 'train my team'],
-      answer: function () { return '<p>Our <strong>AI consultation</strong> is a practical review of your business. We look at your processes, tools and goals, then give you a clear plan: what to automate first, which AI tools are worth paying for, the likely cost and how to introduce it to your team.</p>' +
-        '<p>The first 30-minute call is free, with no obligation.</p>' + BOOK(); } },
+    { id: 'consult', keys: ['consultation', 'consult', 'consulting', 'advice', 'advise', 'strategy', 'digital strategy', 'business development', 'where to start', 'not sure'],
+      answer: function () { return '<p>Our <strong>digital strategy</strong> service looks at your website, search visibility and social pages, then gives you a clear plan with priorities, so you know what to do first.</p>' +
+        '<p>The first consultation is free.</p>' +
+        BOOK(); } },
 
     { id: 'book', keys: ['book', 'booking a call', 'free consultation', 'free call', 'schedule', 'meeting', 'call me', 'appointment with you', 'get started', 'start a project', 'hire', 'work with you', 'interested', 'quote', 'proposal'],
       answer: function () { return '<p>Great! The easiest way is to message us on WhatsApp. Tell us a little about your business and what you\'d like to improve, and we\'ll arrange a free consultation.</p>' + BOOK(); } },
@@ -82,12 +80,12 @@
         waButton('Ask for a quote', "Hello Bashademy, I'd like a quote for: "); } },
 
     { id: 'time', keys: ['how long', 'timeline', 'turnaround', 'when can', 'how fast', 'how quickly', 'deadline', 'weeks', 'days', 'take to build'],
-      answer: function () { return '<p>It depends on the size of the project. A simple website or a single automation is much quicker than a large web app or a full SEO programme.</p>' +
+      answer: function () { return '<p>It depends on the size of the project. A poster or a simple website is much quicker than a large web app or a full SEO programme.</p>' +
         '<p>We\'ll give you a clear timeline in your quote after the free consultation. SEO is ongoing, and results build up over months rather than days.</p>'; },
       chips: ['Pricing', 'Book a free consultation'] },
 
     { id: 'holiday', keys: ['holiday', 'christmas', 'xmas', 'offer', 'offers', 'discount', 'deal', 'promo', 'promotion', 'special', 'new year', 'season'],
-      answer: function () { return '<p>🎄 We have special holiday-season offers for small businesses on websites, SEO and AI automation. Message us on WhatsApp for the details.</p>' +
+      answer: function () { return '<p>🎄 We have special holiday-season offers for small businesses on websites, SEO and social media. Message us on WhatsApp for the details.</p>' +
         waButton('Ask about the holiday offer', "Hello Bashademy, I'd like to hear about your holiday season offer for small businesses."); } },
 
     { id: 'work', keys: ['portfolio', 'examples', 'example', 'case study', 'case studies', 'previous work', 'past work', 'clients', 'your work', 'projects', 'results', 'reviews', 'testimonials'],
@@ -95,10 +93,29 @@
         '<p><a href="' + page('our-work.html') + '">Visit our work page →</a></p>' +
         waButton('Ask for examples', "Hello Bashademy, I'd like to see examples of your work."); } },
 
-    { id: 'social', keys: ['social media', 'facebook ads', 'instagram', 'tiktok', 'marketing', 'ads', 'advertising', 'content creation', 'posts'],
-      answer: function () { return '<p>Our main focus is now websites, SEO and AI automation, so we don\'t offer social media management as a separate service.</p>' +
-        '<p>We can still help you get more from social media, for example by capturing enquiries from Instagram and Facebook automatically, or making sure your website turns social visitors into customers.</p>'; },
-      chips: ['AI automation', 'Websites'] },
+    { id: 'social', keys: ['social media', 'social media marketing', 'facebook', 'instagram', 'tiktok', 'linkedin', 'marketing', 'content creation', 'posts', 'captions', 'page management', 'manage my page'],
+      answer: function () { return '<p>Yes! We plan, create and manage social media content: graphics, captions, photos and short videos that match your brand. You approve everything before it goes out.</p>' +
+        '<p><a href="' + page('social-media-marketing.html') + '">See social media marketing →</a></p>'; },
+      chips: ['Photo & video', 'Pricing', 'Book a free consultation'] },
+
+    { id: 'ads', keys: ['ad campaign', 'ad campaigns', 'ads', 'paid ads', 'facebook ads', 'google ads', 'instagram ads', 'advertising', 'boost'],
+      answer: function () { return '<p>We don\'t run paid ad campaigns at the moment. We can help you get noticed with social media content, SEO and a strong website.</p>'; },
+      chips: ['Social media', 'SEO & AI visibility'] },
+
+    { id: 'brand', keys: ['brand', 'branding', 'brand identity', 'logo', 'logos', 'design', 'designer', 'graphic design', 'poster', 'posters', 'flyer', 'product design'],
+      answer: function () { return '<p>We design logos, brand identities, posters, social media designs and products, so your business looks the same everywhere.</p>' +
+        '<p><a href="' + page('services.html#brand') + '">See brand &amp; design →</a></p>'; },
+      chips: ['Photo & video', 'Pricing', 'Book a free consultation'] },
+
+    { id: 'photo', keys: ['photo', 'photos', 'photography', 'photographer', 'photoshoot', 'video', 'videos', 'videography', 'videographer', 'reel', 'reels', 'filming'],
+      answer: function () { return '<p>Yes, we do photography, videos and reels for websites and social pages. Tell us what you\'d like to show and we\'ll plan the shoot around it.</p>' +
+        '<p><a href="' + page('services.html#photo-video') + '">See photo &amp; video →</a></p>'; },
+      chips: ['Social media', 'Pricing', 'Book a free consultation'] },
+
+    { id: 'creative', keys: ['creativity', 'creative', 'support creativity', 'artist', 'artists', 'maker', 'makers', 'creators'],
+      answer: function () { return '<p>In two ways. <strong>We do it:</strong> we design websites, brands and content, and build our own products. <strong>We support it:</strong> we help people who make things get found, and share what we know through Bashademy Learn.</p>' +
+        '<p><a href="' + page('about.html') + '">More about Bashademy →</a></p>'; },
+      chips: ['Our services', 'Free tutorials'] },
 
     { id: 'location', keys: ['where are you', 'location', 'located', 'based', 'country', 'sri lanka', 'colombo', 'office', 'address', 'international', 'abroad', 'remote', 'overseas'],
       answer: function () { return '<p>We\'re based in Sri Lanka and work with clients online through WhatsApp, email and video calls, so we can help wherever your business is.</p>'; },
@@ -112,7 +129,7 @@
       answer: function () { return '<p>Of course! You can reach the Bashademy team directly on WhatsApp at <strong>+94 70 142 1951</strong>.</p>' +
         waButton('Chat with the team', 'Hello Bashademy, '); } },
 
-    { id: 'learn', keys: ['learn', 'learning', 'tutorial', 'tutorials', 'course', 'courses', 'lesson', 'lessons', 'youtube', 'video', 'videos', 'teach', 'education', 'study', 'class', 'classes', 'training'],
+    { id: 'learn', keys: ['learn', 'learning', 'tutorial', 'tutorials', 'course', 'courses', 'lesson', 'lessons', 'youtube', 'video lessons', 'video tutorials', 'teach', 'education', 'study', 'class', 'classes', 'training'],
       answer: function () { return '<p>📚 <strong>Bashademy Learn</strong> has free video tutorials from our YouTube channel, with courses and interactive learning tools on the way.</p>' +
         '<p><a href="' + page('learn/index.html') + '">Go to Bashademy Learn →</a></p>' +
         '<p><a href="https://www.youtube.com/@Bashademy?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube ↗</a></p>'; },
@@ -128,12 +145,12 @@
 
   // Quick-reply chips map straight to an intent.
   var CHIP_MAP = {
-    'Our services': 'services', 'Websites': 'website', 'SEO & AI visibility': 'seo', 'AI automation': 'automation',
-    'AI consultation': 'consult', 'Chatbots': 'chatbot', 'Pricing': 'price', 'How much does a website cost?': 'price',
+    'Our services': 'services', 'Websites': 'website', 'SEO & AI visibility': 'seo', 'Social media': 'social',
+    'Brand & design': 'brand', 'Photo & video': 'photo', 'Digital strategy': 'consult', 'Pricing': 'price', 'How much does a website cost?': 'price',
     'How long does it take?': 'time', 'What is AI visibility?': 'aivis', 'Get a free SEO review': 'seoreview',
     'Book a free consultation': 'book', 'Talk to a person': 'human', 'Holiday offer': 'holiday', 'Free tutorials': 'learn'
   };
-  var START_CHIPS = ['Our services', 'Websites', 'SEO & AI visibility', 'AI automation', 'Free tutorials', 'Pricing', 'Talk to a person'];
+  var START_CHIPS = ['Our services', 'Websites', 'SEO & AI visibility', 'Social media', 'Brand & design', 'Pricing', 'Talk to a person'];
 
   function norm(t) { return ' ' + t.toLowerCase().replace(/[^a-z0-9\s'.-]/g, ' ').replace(/\s+/g, ' ').trim() + ' '; }
   function match(text) {
@@ -169,7 +186,7 @@
 
   var teaser = document.createElement('div');
   teaser.className = 'bchat-teaser';
-  teaser.textContent = 'Hi 👋 Questions about websites, SEO or AI automation? Ask me!';
+  teaser.textContent = 'Hi 👋 Questions about websites, SEO or social media? Ask me!';
 
   var panel = document.createElement('section');
   panel.className = 'bchat-panel';
@@ -247,7 +264,7 @@
       history = past;
       setChips(START_CHIPS);
     } else {
-      addMsg('bot', '<p>Hi, I\'m the Bashademy Assistant! 👋</p><p>I can tell you about our websites, SEO &amp; AI visibility and AI automation services, or help you book a free consultation. What would you like to know?</p>');
+      addMsg('bot', '<p>Hi, I\'m the Bashademy Assistant! 👋</p><p>I can tell you about our website, SEO, social media, design, photo and video services, or help you book a free consultation. What would you like to know?</p>');
       setChips(START_CHIPS);
     }
   }

@@ -324,3 +324,11 @@
 @media(max-width:680px){.home-learn{padding:70px 0}.home-learn-inner{grid-template-columns:1fr;gap:26px}}
 .home-learn+.home-products{padding-top:95px}
 @media(max-width:680px){.home-learn+.home-products{padding-top:70px}}
+
+/* Six-service grid, service sections and inline links */
+.service-grid-six{grid-template-columns:repeat(3,1fr)}
+.service-anchor{scroll-margin-top:70px}
+.service-points{margin:0 0 22px;padding-left:20px;font-size:14px;line-height:2;color:var(--muted)}
+.inline-link{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:900px){.service-grid-six{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:681px){.hero h1{font-size:clamp(40px,5.2vw,68px)}}

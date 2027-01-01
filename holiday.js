@@ -43,7 +43,7 @@
       '<ul class="holiday-list">' +
         '<li>A new or improved website</li>' +
         '<li>SEO &amp; visibility in AI assistants</li>' +
-        '<li>AI automation for enquiries &amp; admin</li>' +
+        '<li>Social media marketing &amp; content</li>' +
       '</ul>' +
       '<div class="holiday-actions">' +
         '<a class="holiday-cta" href="' + WA + '" target="_blank" rel="noopener">Claim your holiday offer <span aria-hidden="true">↗</span></a>' +
